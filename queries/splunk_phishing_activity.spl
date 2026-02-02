@@ -1,0 +1,1 @@
+index=o365 sourcetype=exchange | search SenderDomain!="company.com" 
